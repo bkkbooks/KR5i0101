@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR5i0101/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5i0101/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 青羊宮碑記
+  date: '2015-08-29 17:59:15.113825'
+  source:
+    repository: kanripo
+    path: KR5i0101
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0101_001-CK-KZ-jye.yaml, hash: 'sha256:e983aff02e49dce60f6f2742d59b80da1e6a031e256391772051b4c38482fd9c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0101_001-CK-KZ-jye.markers.yaml, hash: 'sha256:3043a6ab4f6fd88fbf11f94760586564ff13c4b57fa324909676220b4bbae15a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0101_01p001a
+    span:
+    - body
+    - 0
+    - 4896
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:37988d2bba58a941ddcc5ad92da0ee2e577b3561a4f3698192a18e701e919b69
